@@ -3,13 +3,13 @@
 	url = https://github.com/Penglai-Enclave/penglai-buildroot.git
 [submodule "Penglai-sdk-TVM"]
 	path = Penglai-sdk-TVM
-	url = https://github.com/Penglai-Enclave/Penglai-sdk-TVM.git
+	url = https://github.com/rob-petenzi/Penglai-sdk-TVM.git
 [submodule "Penglai-Linux-TVM"]
 	path = Penglai-Linux-TVM
-	url = https://github.com/Penglai-Enclave/Penglai-Linux-TVM.git
+	url = https://github.com/rob-petenzi/Penglai-Linux-TVM.git
 [submodule "Penglai-Opensbi-TVM"]
 	path = Penglai-Opensbi-TVM
-	url = https://github.com/Penglai-Enclave/Penglai-Opensbi-TVM.git
+	url = https://github.com/rob-petenzi/Penglai-Opensbi-TVM.git
 [submodule "penglai-qemu"]
 	path = penglai-qemu
-	url = https://github.com/Penglai-Enclave/penglai-qemu.git
+	url = https://github.com/rob-petenzi/penglai-qemu.git

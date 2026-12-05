@@ -1,6 +1,3 @@
-[submodule "penglai-buildroot"]
-	path = penglai-buildroot
-	url = https://github.com/Penglai-Enclave/penglai-buildroot.git
 [submodule "Penglai-sdk-TVM"]
 	path = Penglai-sdk-TVM
 	url = https://github.com/rob-petenzi/Penglai-sdk-TVM.git
